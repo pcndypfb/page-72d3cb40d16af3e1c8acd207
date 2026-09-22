@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "856a6d3af2cf1c7f61ad86bf",
+  "owner": "pcndypfb",
+  "repo": "page-72d3cb40d16af3e1c8acd207",
+  "title": "河童",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "72d3cb40d16af3e1c8acd207",
+      "a": "河童",
+      "b": "机场官网线路发布页",
+      "entity": "河童",
+      "brand": "河童",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9f02d8ae972365a9c73c47cddf5ceba6781247cf3caa3114f6745fd487b7b405",
+      "content": {
+        "primary_entity": "河童",
+        "keyword1": "河童",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，围绕订阅套餐与设备适配展开说明。河童提供基础版、旗舰版与团队版三档服务，分别对应每月100GB、300GB与1000GB流量，支持3台、5台与20台设备同时在线。旗舰版额外提供IPLC专线游戏加速优化，团队版支持企业定制路由。不同设备可按客户端文档配置订阅，按年付可节省费用。",
+          "AI_HERO_SUBTITLE": "河童订阅套餐与设备配置指南",
+          "AI_HERO_INTRO": "河童是一款面向多设备用户的网络加速服务，提供从个人到团队的多档订阅选择。基础版适合日常浏览，旗舰版针对流媒体与游戏加速优化，团队版支持更多设备与定制路由。用户可根据设备数量与流量需求选择套餐，并按对应客户端文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "河童多设备订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线加速",
+          "AI_HIGHLIGHT_3": "按年付节省约两个月费用",
+          "AI_FEATURES_TITLE": "河童核心特点",
+          "AI_FEATURES_INTRO": "从套餐选择到设备配置，河童围绕实际使用场景设计服务内容。",
+          "AI_FEATURE_TITLE_1": "套餐按需选择",
+          "AI_FEATURE_TEXT_1": "基础版100GB/月支持3台设备，旗舰版300GB/月支持5台设备，团队版1000GB/月支持20台设备，按流量与设备数匹配需求。",
+          "AI_FEATURE_TITLE_2": "游戏加速优化",
+          "AI_FEATURE_TEXT_2": "旗舰版提供IPLC专线节点，针对游戏延迟与流媒体播放进行线路优化，适合对速度要求较高的用户。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "支持按月或按年付费，按年付可节省约两个月费用，团队版还支持企业定制路由与专属客户经理。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "河童支持常见桌面与移动系统，用户可根据设备类型选择对应客户端，并参照客户端说明导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合流媒体与游戏，团队版适合多设备团队协作。按年付分别只需¥150、¥350与¥850。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选择服务、确认设备适配、按客户端文档配置订阅，即可开始使用河童。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，从基础版、旗舰版或团队版中选择合适的订阅方案。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端要求，台式机、笔记本与移动设备可选用不同的客户端程序。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接或配置信息后，按所选客户端的文档说明导入，即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "河童支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "河童支持常见的桌面与移动系统，用户可根据设备类型选择对应客户端。不同平台的具体适配情况请以客户端文档为准。",
+          "AI_FAQ_QUESTION_2": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出限制可能导致无法连接，建议按实际设备数量选择。",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "在购买后获取订阅链接或配置信息，打开对应客户端，找到订阅导入功能并粘贴链接，保存后更新即可使用。",
+          "AI_FAQ_QUESTION_4": "月付与年付有什么区别？",
+          "AI_FAQ_ANSWER_4": "月付按月计费，年付一次性支付全年费用。基础版年付¥150，旗舰版年付¥350，团队版年付¥850，比月付节省约两个月费用。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线有什么优势？",
+          "AI_FAQ_ANSWER_5": "IPLC专线为游戏和流媒体场景优化，可降低延迟与卡顿，适合对连接质量要求较高的用户。实际速度受本地网络影响。",
+          "AI_CLOSING_TITLE": "开始使用河童",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择合适的套餐，按客户端文档完成订阅配置即可连接使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nlkgwiz.cn",
+    "host": "nlkgwiz.cn"
+  },
+  "file_hashes": {
+    "index.html": "0de0e493f1433cce5dd475ead1b562e1d90274952f7483d586788c5bab57f3db",
+    "sitemap.xml": "bb30f5f4d6627e5a397364c48817ec1961a056d3571c6dafe8ccfb0c9e678267",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2adf9fc5ba24550b7615c54ee35a7617a537915a91488db282df703d200b59eb",
+    "robots.txt": "5075f9498a5f6dbf9b05eea5a2e6130d1866d892b0eef7bc197784702fdbaafa",
+    "fe2d5505ca29be382fd1ab63497ec39d.txt": "31b46fb6ce8d52b2771ebd16a8dc7a49f2a5b4004cb40e096aff8e648366fab6"
+  },
+  "revision": "af7efedb34cd321f9878d550d83bb95f9f7ad3835c5196d7877b903ed795ecd4"
+}
